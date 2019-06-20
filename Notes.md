@@ -1,0 +1,20 @@
+### 1. See Menu
+- Display 'Welcome to TicTacToe!'
+- Display 'Game Options:'
+- Display '1. Human v. Human'
+- Write Test
+
+### 2. Get User Input & Display Empty Board
+- Get User Input
+- Display Empty Board
+- Write Test
+
+### 3. Human Plays Move 
+- Create human players
+- Get user input for move 
+- Update spot
+- Display Board
+- Write test
+
+### 4. Check Game Result
+- 
